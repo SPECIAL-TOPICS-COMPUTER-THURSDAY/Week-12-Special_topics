@@ -502,11 +502,11 @@ graph TD
 - เตรียม Components สำหรับ ESP-NOW
 
 ### 🎯 Checklist ก่อนไปบทต่อไป:
-- [ ] ESP-IDF ติดตั้งเรียบร้อย (ทั้ง Windows และ macOS)
-- [ ] `idf.py --version` แสดงเวอร์ชั่นถูกต้อง
-- [ ] `idf.py build` ทำงานได้สำเร็จ
-- [ ] `idf.py flash monitor` ทำงานได้
-- [ ] ESP32 อย่างน้อย 2 ตัว พร้อมใช้งาน
+- [/ ] ESP-IDF ติดตั้งเรียบร้อย (ทั้ง Windows และ macOS)
+- [ /] `idf.py --version` แสดงเวอร์ชั่นถูกต้อง
+- [ /] `idf.py build` ทำงานได้สำเร็จ
+- [ /] `idf.py flash monitor` ทำงานได้
+- [ /] ESP32 อย่างน้อย 2 ตัว พร้อมใช้งาน
 
 ### 📝 เตรียมของสำหรับบทต่อไป:
 1. **ESP32 Development Board** x 2 ตัว
