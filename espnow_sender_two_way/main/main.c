@@ -15,7 +15,7 @@
 static const char *TAG = "ESP_NOW_CHAT";
 
 // เปลี่ยน MAC ของอีกบอร์ดตามจริง
-static uint8_t partner_mac[6] = {0x94, 0xB5, 0x55, 0xF8, 0x54, 0x70};
+static uint8_t partner_mac[6] = {0x94, 0xB5, 0x55, 0xF8, 0x45, 0xD8};
 
 // โครงสร้างข้อความ
 typedef struct {

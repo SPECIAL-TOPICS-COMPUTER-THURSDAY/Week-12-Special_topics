@@ -13,7 +13,7 @@
 static const char* TAG = "ESP_NOW_SENDER";
 
 // 🔹 MAC Address ของ Receiver (แก้ตามบอร์ดปลายทาง)
-static uint8_t receiver_mac[6] = {0x94, 0xB5, 0x55, 0xF8, 0x54, 0x70};
+static uint8_t receiver_mac[6] = {0x94, 0xB5, 0x55, 0xF8, 0x45, 0xD8};
 
 // 🔹 โครงสร้างข้อมูลที่จะส่ง
 typedef struct {
