@@ -1,0 +1,123 @@
+Command: C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\Wipat\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\espnow_receiver_g1\build\espnow_sensor_g1.elf C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\espnow_receiver_g1\build\bootloader\bootloader.elf --force-color -m 'C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\Wipat\esp\v5.5.1\esp-idf\tools\idf.py'
+$�"%=5
+[0;32mI (40)�ets Jun  8 2016 00:22:57[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct  9 2025 13:16:16[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v1.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=18534h ( 99636) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0002855c vaddr=3ffb0000 size=03eech ( 16108) load[0m
+[0;32mI (128) esp_image: segment 2: paddr=0002c450 vaddr=40080000 size=03bc8h ( 15304) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=82178h (532856) map[0m
+[0;32mI (316) esp_image: segment 4: paddr=000b21a0 vaddr=40083bc8 size=141e8h ( 82408) load[0m
+[0;32mI (349) esp_image: segment 5: paddr=000c6390 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (360) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (361) boot: Disabling RNG early entropy source...[0m
+[0;32mI (371) cpu_start: Multicore app[0m
+[0;32mI (379) cpu_start: Pro cpu start user code[0m
+[0;32mI (379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (380) app_init: Application information:[0m
+[0;32mI (380) app_init: Project name:     espnow_sensor_g1[0m
+[0;32mI (384) app_init: App version:      e505026[0m
+[0;32mI (388) app_init: Compile time:     Oct  9 2025 13:12:16[0m
+[0;32mI (393) app_init: ELF file SHA256:  f252808bf...[0m
+[0;32mI (398) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (401) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (405) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (409) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (413) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (419) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (424) heap_init: At 3FFB7FD8 len 00028028 (160 KiB): DRAM[0m
+[0;32mI (430) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (435) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (441) heap_init: At 40097DB0 len 00008250 (32 KiB): IRAM[0m
+[0;32mI (447) spi_flash: detected chip: generic[0m
+[0;32mI (449) spi_flash: flash io: dio[0m
+[0;33mW (452) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (466) main_task: Started on CPU0[0m
+[0;32mI (476) main_task: Calling app_main()[0m
+[0;32mI (506) wifi:wifi driver task: 3ffbfc18, prio:23, stack:6656, core=0[0m
+[0;32mI (516) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (516) wifi:wifi certification version: v7.0[0m
+[0;32mI (516) wifi:config NVS flash: enabled[0m
+[0;32mI (516) wifi:config nano formatting: disabled[0m
+[0;32mI (526) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (526) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (526) wifi:Init management short buffer num: 32[0m
+[0;32mI (536) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (536) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (546) wifi:Init static rx buffer num: 10[0m
+[0;32mI (546) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (556) wifi_init: rx ba win: 6[0m
+[0;32mI (556) wifi_init: accept mbox: 6[0m
+[0;32mI (556) wifi_init: tcpip mbox: 32[0m
+[0;32mI (556) wifi_init: udp mbox: 6[0m
+[0;32mI (566) wifi_init: tcp mbox: 6[0m
+[0;32mI (566) wifi_init: tcp tx win: 5760[0m
+[0;32mI (566) wifi_init: tcp rx win: 5760[0m
+[0;32mI (576) wifi_init: tcp mss: 1440[0m
+[0;32mI (576) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (576) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (586) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (666) wifi:mode : sta (9c:9c:1f:d5:6a:00)[0m
+[0;32mI (666) wifi:enable tsf[0m
+[0;32mI (666) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (666) ESP_NOW_RECEIVER_G1: 🚀 ESP-NOW Receiver G2 initialized[0m
+[0;32mI (666) ESP_NOW_RECEIVER_G1: 📍 Node ID: NODE_G1_001[0m
+[0;32mI (676) ESP_NOW_RECEIVER_G1: 📍 Group ID: 1[0m
+[0;32mI (676) ESP_NOW_RECEIVER_G1: 📍 MAC: 9C:9C:1F:D5:6A:00[0m
+[0;32mI (676) ESP_NOW_RECEIVER_G1: 🎯 Waiting for broadcasts...[0m
+[0;32mI (2616) ESP_NOW_RECEIVER_G1: 📋 Message for Group 2 (ignored)[0m
+[0;32mI (7616) ESP_NOW_RECEIVER_G1: 📥 From MASTER_001 (9C:9C:1F:D6:8B:34)[0m
+[0;32mI (7616) ESP_NOW_RECEIVER_G1:    📨 Message: Status update for all groups[0m
+[0;32mI (7616) ESP_NOW_RECEIVER_G1:    🏷️ Type: INFO[0m
+[0;32mI (7616) ESP_NOW_RECEIVER_G1:    👥 Group: 0[0m
+[0;32mI (7626) ESP_NOW_RECEIVER_G1:    📊 Sequence: 68[0m
+[0;32mI (7626) ESP_NOW_RECEIVER_G1: --------------------------------[0m
+[0;32mI (17616) ESP_NOW_RECEIVER_G1: 📥 From MASTER_001 (9C:9C:1F:D6:8B:34)[0m
+[0;32mI (17616) ESP_NOW_RECEIVER_G1:    📨 Message: Command for Group 1 devices[0m
+[0;32mI (17616) ESP_NOW_RECEIVER_G1:    🏷️ Type: COMMAND[0m
+[0;32mI (17616) ESP_NOW_RECEIVER_G1:    👥 Group: 1[0m
+[0;32mI (17626) ESP_NOW_RECEIVER_G1:    📊 Sequence: 70[0m
+[0;32mI (17626) ESP_NOW_RECEIVER_G1: 🔧 Processing command...[0m
+[0;32mI (17636) ESP_NOW_RECEIVER_G1: 📤 Sending reply: Command received and processed[0m
+[0;32mI (17636) ESP_NOW_RECEIVER_G1: --------------------------------[0m
+[0;32mI (17646) ESP_NOW_RECEIVER_G1: 📡 Reply sent: ✅ Success[0m
+[0;32mI (22616) ESP_NOW_RECEIVER_G1: 📋 Message for Group 2 (ignored)[0m
+[0;32mI (27616) ESP_NOW_RECEIVER_G1: 📥 From MASTER_001 (9C:9C:1F:D6:8B:34)[0m
+[0;32mI (27616) ESP_NOW_RECEIVER_G1:    📨 Message: Status update for all groups[0m
+[0;32mI (27616) ESP_NOW_RECEIVER_G1:    🏷️ Type: INFO[0m
+[0;32mI (27616) ESP_NOW_RECEIVER_G1:    👥 Group: 0[0m
+[0;32mI (27626) ESP_NOW_RECEIVER_G1:    📊 Sequence: 72[0m
+[0;32mI (27626) ESP_NOW_RECEIVER_G1: --------------------------------[0m
+[0;32mI (37616) ESP_NOW_RECEIVER_G1: 📥 From MASTER_001 (9C:9C:1F:D6:8B:34)[0m
+[0;32mI (37616) ESP_NOW_RECEIVER_G1:    📨 Message: Command for Group 1 devices[0m
+[0;32mI (37616) ESP_NOW_RECEIVER_G1:    🏷️ Type: COMMAND[0m
+[0;32mI (37616) ESP_NOW_RECEIVER_G1:    👥 Group: 1[0m
+[0;32mI (37626) ESP_NOW_RECEIVER_G1:    📊 Sequence: 74[0m
+[0;32mI (37626) ESP_NOW_RECEIVER_G1: 🔧 Processing command...[0m
+[0;32mI (37636) ESP_NOW_RECEIVER_G1: 📤 Sending reply: Command received and processed[0m
+[0;32mI (37636) ESP_NOW_RECEIVER_G1: --------------------------------[0m
+[0;32mI (37646) ESP_NOW_RECEIVER_G1: 📡 Reply sent: ✅ Success[0m
+[0;32mI (42616) ESP_NOW_RECEIVER_G1: 📋 Message for Group 2 (ignored)[0m
+[0;32mI (47616) E
