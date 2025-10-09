@@ -1,0 +1,7 @@
+{
+    "idf.portWin": "COM4",
+    "cmake.sourceDirectory": "C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_bidirectional",
+    "files.associations": {
+        "gpio.h": "c"
+    }
+}

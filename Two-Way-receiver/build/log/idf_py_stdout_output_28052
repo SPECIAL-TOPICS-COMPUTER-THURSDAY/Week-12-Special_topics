@@ -1,0 +1,943 @@
+Command: C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\Wipat\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Two-Way-receiver\build\espnow_sender_tx.elf C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Two-Way-receiver\build\bootloader\bootloader.elf --force-color -m 'C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\Wipat\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM4'
+�"%=5
+I (40) boot.ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+I (29) boot: ESP-IDF v5.5.1 2nd stage bootloader
+I (29) boot: compile time Oct  9 2025 11:23:08
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v1.0
+I (33) boot.esp32: SPI Speed      : 40MHz
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=18474h ( 99444) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0002849c vaddr=3ffb0000 size=03eech ( 16108) load[0m
+[0;32mI (128) esp_image: segment 2: paddr=0002c390 vaddr=40080000 size=03c88h ( 15496) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=820d8h (532696) map[0m
+[0;32mI (316) esp_image: segment 4: paddr=000b2100 vaddr=40083c88 size=14128h ( 82216) load[0m
+[0;32mI (348) esp_image: segment 5: paddr=000c6230 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (360) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (360) boot: Disabling RNG early entropy source...[0m
+[0;32mI (371) cpu_start: Multicore app[0m
+[0;32mI (379) cpu_start: Pro cpu start user code[0m
+[0;32mI (379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (379) app_init: Application information:[0m
+[0;32mI (379) app_init: Project name:     espnow_sender_tx[0m
+[0;32mI (384) app_init: App version:      e505026[0m
+[0;32mI (388) app_init: Compile time:     Oct  9 2025 11:19:45[0m
+[0;32mI (393) app_init: ELF file SHA256:  61fc9ce90...[0m
+[0;32mI (397) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (401) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (405) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (409) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (413) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (419) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (424) heap_init: At 3FFB7FD0 len 00028030 (160 KiB): DRAM[0m
+[0;32mI (429) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (435) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (440) heap_init: At 40097DB0 len 00008250 (32 KiB): IRAM[0m
+[0;32mI (447) spi_flash: detected chip: generic[0m
+[0;32mI (449) spi_flash: flash io: dio[0m
+[0;33mW (452) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (465) main_task: Started on CPU0[0m
+[0;32mI (475) main_task: Calling app_main()[0m
+[0;32mI (505) wifi:wifi driver task: 3ffbfc10, prio:23, stack:6656, core=0[0m
+[0;32mI (515) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (515) wifi:wifi certification version: v7.0[0m
+[0;32mI (515) wifi:config NVS flash: enabled[0m
+[0;32mI (515) wifi:config nano formatting: disabled[0m
+[0;32mI (525) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (525) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (525) wifi:Init management short buffer num: 32[0m
+[0;32mI (535) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (535) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (545) wifi:Init static rx buffer num: 10[0m
+[0;32mI (545) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (555) wifi_init: rx ba win: 6[0m
+[0;32mI (555) wifi_init: accept mbox: 6[0m
+[0;32mI (555) wifi_init: tcpip mbox: 32[0m
+[0;32mI (555) wifi_init: udp mbox: 6[0m
+[0;32mI (565) wifi_init: tcp mbox: 6[0m
+[0;32mI (565) wifi_init: tcp tx win: 5760[0m
+[0;32mI (565) wifi_init: tcp rx win: 5760[0m
+[0;32mI (575) wifi_init: tcp mss: 1440[0m
+[0;32mI (575) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (575) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (585) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (655) wifi:mode : sta (9c:9c:1f:d5:6a:00)[0m
+[0;32mI (665) wifi:enable tsf[0m
+[0;32mI (665) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (665) ESP_NOW_BIDIRECTIONAL: 🚀 ESP-NOW bidirectional communication initialized[0m
+[0;32mI (665) ESP_NOW_BIDIRECTIONAL: 📍 My MAC: 9C:9C:1F:D5:6A:00[0m
+[0;32mI (675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #0[0m
+[1;31mE (765) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (5675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #1[0m
+[1;31mE (5755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (10675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #2[0m
+[1;31mE (10755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (15675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #3[0m
+[1;31mE (15755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (20675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #4[0m
+[1;31mE (20755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (25675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #5[0m
+[1;31mE (25755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (30675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #6[0m
+[1;31mE (30755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (35675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #7[0m
+[1;31mE (35755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (40675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #8[0m
+[1;31mE (40755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (45675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #9[0m
+[1;31mE (45755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (50675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #10[0m
+[1;31mE (50755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (55675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #11[0m
+[1;31mE (55755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (60675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #12[0m
+[1;31mE (60765) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (65675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #13[0m
+[1;31mE (65755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (70675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #14[0m
+[1;31mE (70765) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (75675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #15[0m
+[1;31mE (75755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (80675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #16[0m
+[1;31mE (80755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (83395) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Hello from Sender! Count: 0):[0m
+[0;32mI (83395) ESP_NOW_BIDIRECTIONAL:    💬 Message: [0m
+[0;32mI (83395) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (83405) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 4610419260773209501 ms[0m
+[0;32mI (83505) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[1;31mE (83585) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (85675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #17[0m
+[1;31mE (85755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (90675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #18[0m
+[1;31mE (90755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (95675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #19[0m
+[1;31mE (95755) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (99815) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_A):[0m
+[0;32mI (99815) ESP_NOW_BIDIRECTIONAL:    💬 Message: Hello! This is message #0[0m
+[0;32mI (99815) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (99815) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 230 ms[0m
+[0;32mI (99925) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[1;31mE (100005) ESP_NOW_BIDIRECTIONAL: ❌ Failed to deliver message[0m
+[0;32mI (100625) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_A):[0m
+[0;32mI (100625) ESP_NOW_BIDIRECTIONAL:    💬 Message: Hello! This is message #0[0m
+[0;32mI (100635) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (100635) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 230 ms[0m
+[0;32mI (100675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #20[0m
+[0;32mI (100745) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (100745) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (100745) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (100965) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (100965) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (100965) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (100975) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 368 ms[0m
+[0;32mI (101075) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (101075) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (101075) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (101075) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (101085) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 478 ms[0m
+[0;32mI (101185) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (101185) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (101185) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (101405) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (101405) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (101405) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (101415) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 809 ms[0m
+[0;32mI (101515) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (101515) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (101515) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (101515) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (101525) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 919 ms[0m
+[0;32mI (101625) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (101625) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (101625) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (101855) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (101855) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (101855) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (101865) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 1249 ms[0m
+[0;32mI (101965) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (101965) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (101965) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (101965) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (101975) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 1369 ms[0m
+[0;32mI (102075) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (102075) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (102075) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (102285) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (102295) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (102295) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (102295) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 1699 ms[0m
+[0;32mI (102405) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (102405) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (102405) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (102405) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (102415) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 1809 ms[0m
+[0;32mI (102515) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (102515) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (102515) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (102725) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (102735) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (102735) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (102735) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 2139 ms[0m
+[0;32mI (102845) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (102845) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (102845) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (102845) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (102855) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 2249 ms[0m
+[0;32mI (102955) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (102955) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (102955) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (103175) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (103175) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (103175) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (103185) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 2579 ms[0m
+[0;32mI (103285) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (103285) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (103285) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (103285) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (103295) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 2689 ms[0m
+[0;32mI (103395) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (103395) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (103395) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (103605) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (103615) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (103615) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (103615) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 3019 ms[0m
+[0;32mI (103725) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (103725) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (103725) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (103725) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (103735) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 3129 ms[0m
+[0;32mI (103835) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (103835) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (103835) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (104045) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (104055) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (104055) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (104055) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 3459 ms[0m
+[0;32mI (104165) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (104165) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (104165) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (104165) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (104175) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 3569 ms[0m
+[0;32mI (104275) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (104275) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (104275) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (104495) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (104495) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (104495) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (104495) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 3899 ms[0m
+[0;32mI (104605) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (104605) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (104605) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (104605) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (104615) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 4009 ms[0m
+[0;32mI (104725) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (104725) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (104725) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (104935) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (104945) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (104945) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (104945) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 4349 ms[0m
+[0;32mI (105055) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (105055) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (105055) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (105055) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (105065) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 4459 ms[0m
+[0;32mI (105165) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (105165) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (105165) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (105375) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (105385) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (105385) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (105385) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 4789 ms[0m
+[0;32mI (105495) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (105495) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (105495) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (105495) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (105505) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 4899 ms[0m
+[0;32mI (105605) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (105605) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (105605) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (105675) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #21[0m
+[0;32mI (105675) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (105935) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_A):[0m
+[0;32mI (105945) ESP_NOW_BIDIRECTIONAL:    💬 Message: Hello! This is message #1[0m
+[0;32mI (105945) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (105945) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 5230 ms[0m
+[0;32mI (106055) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (106055) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (106055) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (106055) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (106065) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 5230 ms[0m
+[0;32mI (106175) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (106175) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (106175) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (106175) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (106185) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 5348 ms[0m
+[0;32mI (106285) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (106285) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (106285) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (106285) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (106295) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 5458 ms[0m
+[0;32mI (106405) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (106405) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (106405) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (106405) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (106415) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (106835) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (106845) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (106845) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (106845) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 6028 ms[0m
+[0;32mI (106955) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (106955) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (106955) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (106965) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (106965) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 6139 ms[0m
+[0;32mI (107075) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (107075) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (107075) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (107075) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (107085) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 6248 ms[0m
+[0;32mI (107185) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (107185) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (107185) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (107185) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (107195) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 6359 ms[0m
+[0;32mI (107305) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (107305) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (107305) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (107315) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (107315) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (107735) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (107745) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (107745) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (107745) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 6928 ms[0m
+[0;32mI (107855) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (107855) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (107855) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (107865) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (107865) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 7039 ms[0m
+[0;32mI (107975) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (107975) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (107975) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (107975) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (107985) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 7149 ms[0m
+[0;32mI (108085) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (108085) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (108085) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (108085) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (108095) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 7259 ms[0m
+[0;32mI (108205) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (108205) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (108205) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (108215) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (108215) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (108635) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (108645) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (108645) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (108645) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 7828 ms[0m
+[0;32mI (108755) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (108755) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (108755) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (108765) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (108765) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 7939 ms[0m
+[0;32mI (108875) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (108875) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (108875) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (108875) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (108885) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 8048 ms[0m
+[0;32mI (108985) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (108985) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (108985) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (108985) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (108995) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 8159 ms[0m
+[0;32mI (109105) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (109105) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (109105) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (109105) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (109115) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (109535) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (109545) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (109545) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (109545) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 8728 ms[0m
+[0;32mI (109655) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (109655) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (109655) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (109665) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (109665) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 8839 ms[0m
+[0;32mI (109775) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (109775) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (109775) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (109775) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (109785) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 8948 ms[0m
+[0;32mI (109885) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (109885) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (109885) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (109885) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (109895) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 9059 ms[0m
+[0;32mI (110005) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (110005) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (110005) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (110005) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (110015) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (110435) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (110445) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (110445) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (110445) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 9629 ms[0m
+[0;32mI (110555) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (110555) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (110555) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (110565) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (110565) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 9739 ms[0m
+[0;32mI (110675) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (110675) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (110675) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (110675) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (110685) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 9849 ms[0m
+[0;32mI (110685) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #22[0m
+[0;32mI (110785) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (110785) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (110785) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (110785) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (110795) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 9959 ms[0m
+[0;32mI (110895) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (110895) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_A):[0m
+[0;32mI (110895) ESP_NOW_BIDIRECTIONAL:    💬 Message: Hello! This is message #2[0m
+[0;32mI (110895) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (110905) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 10229 ms[0m
+[0;32mI (111005) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (111005) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111005) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (111005) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (111015) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (111025) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 10519 ms[0m
+[0;32mI (111125) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (111125) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111125) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (111125) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (111135) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (111145) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 10635 ms[0m
+[0;32mI (111245) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (111245) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111245) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111245) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (111255) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (111265) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (111265) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 10755 ms[0m
+[0;32mI (111375) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (111375) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111375) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111375) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111385) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111385) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111465) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (111475) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (111475) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (111475) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 10869 ms[0m
+[0;32mI (111585) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (111585) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (111915) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (111915) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (111915) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (111915) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 10985 ms[0m
+[0;32mI (112025) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112025) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112025) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112035) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (112035) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (112045) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11099 ms[0m
+[0;32mI (112145) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112145) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112145) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112155) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (112155) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (112165) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11209 ms[0m
+[0;32mI (112265) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112265) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112265) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112275) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (112275) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (112285) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11319 ms[0m
+[0;32mI (112385) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112385) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112385) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112395) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (112395) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (112405) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11429 ms[0m
+[0;32mI (112505) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112505) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112515) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112515) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (112515) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (112525) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11545 ms[0m
+[0;32mI (112625) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112625) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112625) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112635) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (112635) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (112645) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11665 ms[0m
+[0;32mI (112745) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112745) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112745) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112755) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (112755) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (112765) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11785 ms[0m
+[0;32mI (112865) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112865) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112875) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112875) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (112875) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (112885) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 11905 ms[0m
+[0;32mI (112985) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (112985) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (112985) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (112995) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (112995) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (113005) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12025 ms[0m
+[0;32mI (113105) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113105) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113115) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113115) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (113115) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (113125) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12145 ms[0m
+[0;32mI (113225) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113225) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113225) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113235) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (113235) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (113245) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12265 ms[0m
+[0;32mI (113345) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113345) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113345) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113355) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (113355) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (113365) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12385 ms[0m
+[0;32mI (113465) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113465) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113475) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113475) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (113475) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (113485) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12505 ms[0m
+[0;32mI (113585) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113585) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113595) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113595) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (113595) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (113605) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12625 ms[0m
+[0;32mI (113705) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113705) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113705) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113715) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (113715) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (113725) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12745 ms[0m
+[0;32mI (113825) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113825) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113825) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113835) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (113835) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (113845) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12865 ms[0m
+[0;32mI (113945) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (113945) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (113945) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (113955) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (113955) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (113965) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 12985 ms[0m
+[0;32mI (114065) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114065) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114065) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114075) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (114075) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (114085) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13105 ms[0m
+[0;32mI (114185) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114185) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114195) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114195) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (114195) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (114205) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13225 ms[0m
+[0;32mI (114305) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114305) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114305) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114315) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (114315) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (114325) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13345 ms[0m
+[0;32mI (114425) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114425) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114425) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114435) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (114435) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (114445) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13465 ms[0m
+[0;32mI (114545) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114545) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114555) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114555) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (114555) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (114565) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13585 ms[0m
+[0;32mI (114665) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114665) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114675) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114675) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (114675) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (114685) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13705 ms[0m
+[0;32mI (114785) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114785) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114785) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114795) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (114795) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (114805) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13825 ms[0m
+[0;32mI (114905) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (114905) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (114915) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (114915) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (114915) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (114925) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 13945 ms[0m
+[0;32mI (115025) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115025) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115035) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115035) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (115035) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (115045) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14065 ms[0m
+[0;32mI (115145) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115145) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115145) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115155) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (115155) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (115165) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14185 ms[0m
+[0;32mI (115265) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115265) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115265) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115275) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (115275) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (115285) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14305 ms[0m
+[0;32mI (115385) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115385) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115385) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115395) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (115395) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (115405) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14425 ms[0m
+[0;32mI (115505) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115505) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115515) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115515) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (115515) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (115525) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14545 ms[0m
+[0;32mI (115625) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115625) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115635) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115635) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (115635) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (115645) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14665 ms[0m
+[0;32mI (115695) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #23[0m
+[0;32mI (115745) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115745) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115745) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115745) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115755) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (115765) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (115765) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14785 ms[0m
+[0;32mI (115875) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (115875) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (115985) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (115985) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (115985) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (115985) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 14905 ms[0m
+[0;32mI (116095) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116095) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116095) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116105) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (116105) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (116115) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15025 ms[0m
+[0;32mI (116215) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116215) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116215) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_A):[0m
+[0;32mI (116225) ESP_NOW_BIDIRECTIONAL:    💬 Message: Hello! This is message #3[0m
+[0;32mI (116225) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 3[0m
+[0;32mI (116235) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15229 ms[0m
+[0;32mI (116335) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116335) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116345) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116345) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (116345) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (116355) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15145 ms[0m
+[0;32mI (116455) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116455) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116465) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116465) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (116465) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (116475) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15265 ms[0m
+[0;32mI (116575) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116575) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116585) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116585) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #23 - Thanks![0m
+[0;32mI (116585) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 23[0m
+[0;32mI (116595) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15385 ms[0m
+[0;32mI (116695) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116695) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116705) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116705) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (116705) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (116715) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15499 ms[0m
+[0;32mI (116815) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116815) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116825) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116825) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (116825) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (116835) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15615 ms[0m
+[0;32mI (116935) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (116935) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (116945) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (116945) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (116945) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (116955) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15735 ms[0m
+[0;32mI (117055) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117055) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117065) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117065) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (117065) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (117075) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15855 ms[0m
+[0;32mI (117175) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117175) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117175) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117185) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #3 - Thanks![0m
+[0;32mI (117185) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 3[0m
+[0;32mI (117195) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 15975 ms[0m
+[0;32mI (117295) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117295) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117305) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117305) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (117305) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (117315) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16095 ms[0m
+[0;32mI (117415) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117415) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117425) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117425) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (117425) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (117435) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16215 ms[0m
+[0;32mI (117535) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117535) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117535) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117545) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #23 - Thanks![0m
+[0;32mI (117545) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 23[0m
+[0;32mI (117555) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16335 ms[0m
+[0;32mI (117655) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117655) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117665) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117665) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (117665) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (117675) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16455 ms[0m
+[0;32mI (117775) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117775) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117785) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117785) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (117785) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (117795) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16575 ms[0m
+[0;32mI (117895) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (117895) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (117895) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (117905) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (117905) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (117915) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16695 ms[0m
+[0;32mI (118015) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118015) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118025) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118025) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (118025) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (118035) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16815 ms[0m
+[0;32mI (118135) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118135) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118145) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118145) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #3 - Thanks![0m
+[0;32mI (118145) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 3[0m
+[0;32mI (118155) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 16935 ms[0m
+[0;32mI (118255) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118255) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118265) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118265) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (118265) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (118275) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17055 ms[0m
+[0;32mI (118375) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118375) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118385) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118385) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (118385) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (118395) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17175 ms[0m
+[0;32mI (118495) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118495) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118505) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118505) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #23 - Thanks![0m
+[0;32mI (118505) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 23[0m
+[0;32mI (118515) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17295 ms[0m
+[0;32mI (118615) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118615) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118615) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118625) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (118625) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (118635) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17415 ms[0m
+[0;32mI (118735) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118735) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118745) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118745) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (118745) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (118755) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17535 ms[0m
+[0;32mI (118855) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118855) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118865) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118865) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (118865) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (118875) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17655 ms[0m
+[0;32mI (118975) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (118975) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (118985) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (118985) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (118985) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (118995) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17775 ms[0m
+[0;32mI (119095) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119095) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119105) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119105) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #3 - Thanks![0m
+[0;32mI (119105) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 3[0m
+[0;32mI (119115) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 17895 ms[0m
+[0;32mI (119215) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119215) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119225) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119225) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (119225) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (119235) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18015 ms[0m
+[0;32mI (119335) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119335) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119345) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119345) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (119345) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (119355) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18135 ms[0m
+[0;32mI (119455) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119455) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119465) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119465) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #23 - Thanks![0m
+[0;32mI (119465) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 23[0m
+[0;32mI (119475) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18255 ms[0m
+[0;32mI (119575) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119575) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119585) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119585) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (119585) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (119595) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18375 ms[0m
+[0;32mI (119695) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119695) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119705) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119705) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (119705) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (119715) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18495 ms[0m
+[0;32mI (119815) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119815) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119825) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119825) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (119825) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (119835) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18615 ms[0m
+[0;32mI (119935) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (119935) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (119935) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (119945) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (119945) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (119955) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18735 ms[0m
+[0;32mI (120055) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120055) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120065) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120065) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #3 - Thanks![0m
+[0;32mI (120065) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 3[0m
+[0;32mI (120075) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18855 ms[0m
+[0;32mI (120175) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120175) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120185) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120185) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (120185) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (120195) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 18975 ms[0m
+[0;32mI (120295) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120295) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120305) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120305) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (120305) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (120315) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19095 ms[0m
+[0;32mI (120415) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120415) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120415) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120425) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #23 - Thanks![0m
+[0;32mI (120425) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 23[0m
+[0;32mI (120435) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19215 ms[0m
+[0;32mI (120535) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120535) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120545) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120545) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (120545) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (120555) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19335 ms[0m
+[0;32mI (120655) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120655) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120665) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120665) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #1 - Thanks![0m
+[0;32mI (120665) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 1[0m
+[0;32mI (120675) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19455 ms[0m
+[0;32mI (120695) ESP_NOW_BIDIRECTIONAL: 📤 Sending message #24[0m
+[0;32mI (120775) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120775) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120775) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (120785) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120785) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #20 - Thanks![0m
+[0;32mI (120795) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 20[0m
+[0;32mI (120795) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19575 ms[0m
+[0;32mI (120905) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (120905) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (120905) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #22 - Thanks![0m
+[0;32mI (120915) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 22[0m
+[0;32mI (120915) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19695 ms[0m
+[0;32mI (121025) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121025) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (121025) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #3 - Thanks![0m
+[0;32mI (121025) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 3[0m
+[0;32mI (121035) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19815 ms[0m
+[0;32mI (121135) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121135) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (121135) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #0 - Thanks![0m
+[0;32mI (121135) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 0[0m
+[0;32mI (121145) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 19935 ms[0m
+[0;32mI (121245) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121245) ESP_NOW_BIDIRECTIONAL: ✅ Message delivered successfully[0m
+[0;32mI (121245) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (121245) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #21 - Thanks![0m
+[0;32mI (121255) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 21[0m
+[0;32mI (121265) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 20055 ms[0m
+[0;32mI (121365) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121365) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_A):[0m
+[0;32mI (121365) ESP_NOW_BIDIRECTIONAL:    💬 Message: Hello! This is message #4[0m
+[0;32mI (121365) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 4[0m
+[0;32mI (121375) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 20229 ms[0m
+[0;32mI (121475) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121475) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (121475) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #23 - Thanks![0m
+[0;32mI (121475) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 23[0m
+[0;32mI (121485) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 20175 ms[0m
+[0;32mI (121595) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121595) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (121595) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #2 - Thanks![0m
+[0;32mI (121595) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 2[0m
+[0;32mI (121605) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 20295 ms[0m
+[0;32mI (121715) ESP_NOW_BIDIRECTIONAL: 📤 Sent reply to 94:b5:55:f8:5d:50[0m
+[0;32mI (121715) ESP_NOW_BIDIRECTIONAL: 📥 Received from 94:b5:55:f8:5d:50 (Device_B):[0m
+[0;32mI (121715) ESP_NOW_BIDIRECTIONAL:    💬 Message: Reply to message #24 - Thanks![0m
+[0;32mI (121715) ESP_NOW_BIDIRECTIONAL:    🔢 Counter: 24[0m
+[0;32mI (121725) ESP_NOW_BIDIRECTIONAL:    ⏰ Timestamp: 20415 ms[0m

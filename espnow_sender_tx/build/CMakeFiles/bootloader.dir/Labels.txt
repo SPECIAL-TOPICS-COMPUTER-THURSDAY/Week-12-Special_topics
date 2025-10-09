@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/CMakeFiles/bootloader
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/CMakeFiles/bootloader.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/CMakeFiles/bootloader-complete.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/espnow_sender_tx/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

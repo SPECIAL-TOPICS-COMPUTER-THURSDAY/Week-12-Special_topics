@@ -1,0 +1,81 @@
+Command: ninja flash
+[1/10] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Two-Way Chat_Sender\build\bootloader\esp-idf\esptool_py" && C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/Wipat/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 "C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/Two-Way Chat_Sender/build/bootloader/bootloader.bin""
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[5/10] Linking C static library esp-idf\main\libmain.a
+[6/10] Generating esp-idf/esp_system/ld/sections.ld
+[7/10] Linking CXX executable Two-Way_Chat_Sender.elf
+[8/10] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/Two-Way Chat_Sender/build/Two-Way_Chat_Sender.bin
+[9/10] C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Two-Way Chat_Sender\build\esp-idf\esptool_py" && C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/Wipat/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/Two-Way Chat_Sender/build/partition_table/partition-table.bin" "C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/Two-Way Chat_Sender/build/Two-Way_Chat_Sender.bin""
+Two-Way_Chat_Sender.bin binary size 0xb5fb0 bytes. Smallest app partition is 0x100000 bytes. 0x4a050 bytes (29%) free.
+[9/10] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\Wipat\esp\v5.5.1\esp-idf\components\esptool_py && C:\Users\Wipat\.espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=C:/Users/Wipat/esp/v5.5.1/esp-idf -D SERIAL_TOOL=C:/Users/Wipat/.espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;;C:/Users/Wipat/esp/v5.5.1/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D "WORKING_DIRECTORY=C:/Users/Wipat/LAB12_SP/Week-12-Special_topics/Two-Way Chat_Sender/build" -P C:/Users/Wipat/esp/v5.5.1/esp-idf/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32 -p COM4 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 Two-Way_Chat_Sender.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port COM4
+Connecting.....
+Chip is ESP32-D0WDQ6 (revision v1.0)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 9c:9c:1f:d5:6a:00
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000c5fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26240 bytes to 16488...
+Writing at 0x00001000... (50 %)
+Writing at 0x000075fb... (100 %)
+Wrote 26240 bytes (16488 compressed) at 0x00001000 in 0.9 seconds (effective 239.7 kbit/s)...
+Hash of data verified.
+Compressed 745392 bytes to 468311...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001c0e3... (6 %)
+Writing at 0x000246a8... (10 %)
+Writing at 0x0002e9ad... (13 %)
+Writing at 0x000342c5... (17 %)
+Writing at 0x0003a235... (20 %)
+Writing at 0x0004010d... (24 %)
+Writing at 0x00045f3e... (27 %)
+Writing at 0x0004c429... (31 %)
+Writing at 0x00051a4d... (34 %)
+Writing at 0x00057087... (37 %)
+Writing at 0x0005c3da... (41 %)
+Writing at 0x000622db... (44 %)
+Writing at 0x00067aab... (48 %)
+Writing at 0x0006d5d3... (51 %)
+Writing at 0x000733a9... (55 %)
+Writing at 0x00078d6f... (58 %)
+Writing at 0x0007e89f... (62 %)
+Writing at 0x0008460b... (65 %)
+Writing at 0x00089ee1... (68 %)
+Writing at 0x0008fc61... (72 %)
+Writing at 0x000956f9... (75 %)
+Writing at 0x0009b0dd... (79 %)
+Writing at 0x000a3df4... (82 %)
+Writing at 0x000aba1b... (86 %)
+Writing at 0x000b168e... (89 %)
+Writing at 0x000b71bc... (93 %)
+Writing at 0x000bd49b... (96 %)
+Writing at 0x000c27e0... (100 %)
+Wrote 745392 bytes (468311 compressed) at 0x00010000 in 10.8 seconds (effective 552.9 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 298.6 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

@@ -1,0 +1,340 @@
+Command: C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\Wipat\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Sensor Data_Sender\build\Sensor_Data_Sender.elf C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Sensor Data_Sender\build\bootloader\bootloader.elf --force-color -m 'C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\Wipat\esp\v5.5.1\esp-idf\tools\idf.py'
+�"%=5
+I (40�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct  9 2025 12:29:28[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v1.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=182bch ( 99004) map[0m
+[0;32mI (121) esp_image: segment 1: paddr=000282e4 vaddr=3ffb0000 size=03eech ( 16108) load[0m
+[0;32mI (128) esp_image: segment 2: paddr=0002c1d8 vaddr=40080000 size=03e40h ( 15936) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=81fcch (532428) map[0m
+[0;32mI (316) esp_image: segment 4: paddr=000b1ff4 vaddr=40083e40 size=13f70h ( 81776) load[0m
+[0;32mI (348) esp_image: segment 5: paddr=000c5f6c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (360) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (360) boot: Disabling RNG early entropy source...[0m
+[0;32mI (371) cpu_start: Multicore app[0m
+[0;32mI (379) cpu_start: Pro cpu start user code[0m
+[0;32mI (379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (379) app_init: Application information:[0m
+[0;32mI (379) app_init: Project name:     Sensor_Data_Sender[0m
+[0;32mI (384) app_init: App version:      e505026[0m
+[0;32mI (388) app_init: Compile time:     Oct  9 2025 12:25:14[0m
+[0;32mI (393) app_init: ELF file SHA256:  c39545520...[0m
+[0;32mI (397) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (401) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (405) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (409) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (413) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (419) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (424) heap_init: At 3FFB7FD0 len 00028030 (160 KiB): DRAM[0m
+[0;32mI (430) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (435) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (441) heap_init: At 40097DB0 len 00008250 (32 KiB): IRAM[0m
+[0;32mI (447) spi_flash: detected chip: generic[0m
+[0;32mI (449) spi_flash: flash io: dio[0m
+[0;33mW (452) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (466) main_task: Started on CPU0[0m
+[0;32mI (476) main_task: Calling app_main()[0m
+[0;32mI (506) wifi:wifi driver task: 3ffbfc10, prio:23, stack:6656, core=0[0m
+[0;32mI (516) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (516) wifi:wifi certification version: v7.0[0m
+[0;32mI (516) wifi:config NVS flash: enabled[0m
+[0;32mI (516) wifi:config nano formatting: disabled[0m
+[0;32mI (526) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (526) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (526) wifi:Init management short buffer num: 32[0m
+[0;32mI (536) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (536) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (546) wifi:Init static rx buffer num: 10[0m
+[0;32mI (546) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (556) wifi_init: rx ba win: 6[0m
+[0;32mI (556) wifi_init: accept mbox: 6[0m
+[0;32mI (556) wifi_init: tcpip mbox: 32[0m
+[0;32mI (556) wifi_init: udp mbox: 6[0m
+[0;32mI (566) wifi_init: tcp mbox: 6[0m
+[0;32mI (566) wifi_init: tcp tx win: 5760[0m
+[0;32mI (566) wifi_init: tcp rx win: 5760[0m
+[0;32mI (576) wifi_init: tcp mss: 1440[0m
+[0;32mI (576) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (576) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (586) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (666) wifi:mode : sta (9c:9c:1f:d5:6a:00)[0m
+[0;32mI (666) wifi:enable tsf[0m
+[0;32mI (1166) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (1166) ESP_NOW_SENSOR_SENDER: 🚀 ESP-NOW Sensor Node initialized[0m
+[0;32mI (1166) ESP_NOW_SENSOR_SENDER: 📍 Sensor Node MAC: 9C:9C:1F:D5:6A:00[0m
+[0;32mI (1166) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.00°C | Hum: 63.5% | Light: 527 | Time: 726 ms[0m
+[0;32mI (1166) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (6186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.10°C | Hum: 60.3% | Light: 663 | Time: 5739 ms[0m
+[0;32mI (6186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (11186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.10°C | Hum: 76.1% | Light: 595 | Time: 10739 ms[0m
+[0;32mI (11186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (16186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.40°C | Hum: 79.1% | Light: 278 | Time: 15739 ms[0m
+[0;32mI (16186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (21186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.40°C | Hum: 69.1% | Light: 781 | Time: 20739 ms[0m
+[0;32mI (21186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (26186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.90°C | Hum: 62.3% | Light: 112 | Time: 25739 ms[0m
+[0;32mI (26186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (31186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.70°C | Hum: 75.7% | Light: 92 | Time: 30739 ms[0m
+[0;32mI (31186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (36186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.40°C | Hum: 77.2% | Light: 989 | Time: 35739 ms[0m
+[0;32mI (36186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (41186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.30°C | Hum: 70.3% | Light: 150 | Time: 40739 ms[0m
+[0;32mI (41186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (46186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.40°C | Hum: 69.8% | Light: 268 | Time: 45739 ms[0m
+[0;32mI (46186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (51186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.40°C | Hum: 66.3% | Light: 1014 | Time: 50739 ms[0m
+[0;32mI (51186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (56186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.10°C | Hum: 72.8% | Light: 613 | Time: 55739 ms[0m
+[0;32mI (56186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (61186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.30°C | Hum: 65.7% | Light: 949 | Time: 60739 ms[0m
+[0;32mI (61186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (66186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.10°C | Hum: 74.7% | Light: 89 | Time: 65739 ms[0m
+[0;32mI (66186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (71186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.50°C | Hum: 75.2% | Light: 38 | Time: 70739 ms[0m
+[0;32mI (71186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (76186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.10°C | Hum: 77.3% | Light: 3 | Time: 75739 ms[0m
+[0;32mI (76186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (81186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.60°C | Hum: 65.6% | Light: 759 | Time: 80739 ms[0m
+[0;32mI (81186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (86186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 25.80°C | Hum: 62.2% | Light: 874 | Time: 85739 ms[0m
+[0;32mI (86186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (91186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.60°C | Hum: 60.2% | Light: 975 | Time: 90739 ms[0m
+[0;32mI (91186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (96186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.80°C | Hum: 66.9% | Light: 645 | Time: 95739 ms[0m
+[0;32mI (96186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (101186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.20°C | Hum: 69.9% | Light: 550 | Time: 100739 ms[0m
+[0;32mI (101186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (106186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.20°C | Hum: 67.1% | Light: 706 | Time: 105739 ms[0m
+[0;32mI (106186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (111186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.70°C | Hum: 71.4% | Light: 355 | Time: 110739 ms[0m
+[0;32mI (111186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (116186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.40°C | Hum: 78.2% | Light: 92 | Time: 115739 ms[0m
+[0;32mI (116186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (121186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.00°C | Hum: 61.2% | Light: 826 | Time: 120739 ms[0m
+[0;32mI (121186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (126186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.50°C | Hum: 64.2% | Light: 365 | Time: 125739 ms[0m
+[0;32mI (126186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (131186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.80°C | Hum: 76.9% | Light: 666 | Time: 130739 ms[0m
+[0;32mI (131186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (136186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.50°C | Hum: 75.7% | Light: 114 | Time: 135739 ms[0m
+[0;32mI (136186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (141186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.50°C | Hum: 71.9% | Light: 169 | Time: 140739 ms[0m
+[0;32mI (141186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (146186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.50°C | Hum: 73.3% | Light: 43 | Time: 145739 ms[0m
+[0;32mI (146186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (151186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.80°C | Hum: 76.3% | Light: 435 | Time: 150739 ms[0m
+[0;32mI (151186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (156186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.20°C | Hum: 71.1% | Light: 290 | Time: 155739 ms[0m
+[0;32mI (156186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (161186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.90°C | Hum: 63.2% | Light: 4 | Time: 160739 ms[0m
+[0;32mI (161186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (166186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.00°C | Hum: 79.4% | Light: 525 | Time: 165739 ms[0m
+[0;32mI (166186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (171186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.90°C | Hum: 77.1% | Light: 786 | Time: 170739 ms[0m
+[0;32mI (171186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (176186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.30°C | Hum: 62.0% | Light: 407 | Time: 175739 ms[0m
+[0;32mI (176186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (181186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.50°C | Hum: 63.7% | Light: 407 | Time: 180739 ms[0m
+[0;32mI (181186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (186186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.80°C | Hum: 72.7% | Light: 212 | Time: 185739 ms[0m
+[0;32mI (186186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (191186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.30°C | Hum: 65.2% | Light: 456 | Time: 190739 ms[0m
+[0;32mI (191186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (196186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.10°C | Hum: 75.1% | Light: 1003 | Time: 195739 ms[0m
+[0;32mI (196186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (201186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.10°C | Hum: 66.9% | Light: 608 | Time: 200739 ms[0m
+[0;32mI (201186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (206186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.80°C | Hum: 66.1% | Light: 958 | Time: 205739 ms[0m
+[0;32mI (206186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (211186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.10°C | Hum: 63.5% | Light: 545 | Time: 210739 ms[0m
+[0;32mI (211186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (216186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.20°C | Hum: 63.2% | Light: 887 | Time: 215739 ms[0m
+[0;32mI (216186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (221186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.50°C | Hum: 76.2% | Light: 758 | Time: 220739 ms[0m
+[0;32mI (221186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (226186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.10°C | Hum: 74.4% | Light: 409 | Time: 225739 ms[0m
+[0;32mI (226186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (231186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.50°C | Hum: 69.5% | Light: 111 | Time: 230739 ms[0m
+[0;32mI (231186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (236186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.40°C | Hum: 72.5% | Light: 441 | Time: 235739 ms[0m
+[0;32mI (236186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (241186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.20°C | Hum: 67.1% | Light: 694 | Time: 240739 ms[0m
+[0;32mI (241186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (246186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.60°C | Hum: 76.0% | Light: 1003 | Time: 245739 ms[0m
+[0;32mI (246186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (251186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.40°C | Hum: 64.2% | Light: 37 | Time: 250739 ms[0m
+[0;32mI (251186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (256186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.90°C | Hum: 69.7% | Light: 596 | Time: 255739 ms[0m
+[0;32mI (256186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (261186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.30°C | Hum: 79.6% | Light: 114 | Time: 260739 ms[0m
+[0;32mI (261186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (266186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.10°C | Hum: 70.8% | Light: 1002 | Time: 265739 ms[0m
+[0;32mI (266186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (271186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.90°C | Hum: 79.4% | Light: 151 | Time: 270739 ms[0m
+[0;32mI (271186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (276186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.80°C | Hum: 73.3% | Light: 883 | Time: 275739 ms[0m
+[0;32mI (276186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (281186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.20°C | Hum: 62.5% | Light: 345 | Time: 280739 ms[0m
+[0;32mI (281186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (286186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.60°C | Hum: 60.4% | Light: 37 | Time: 285739 ms[0m
+[0;32mI (286186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (291186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.50°C | Hum: 63.3% | Light: 983 | Time: 290739 ms[0m
+[0;32mI (291186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (296186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.40°C | Hum: 77.9% | Light: 175 | Time: 295739 ms[0m
+[0;32mI (296186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (301186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.70°C | Hum: 64.1% | Light: 744 | Time: 300739 ms[0m
+[0;32mI (301186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (306186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.10°C | Hum: 75.4% | Light: 323 | Time: 305739 ms[0m
+[0;32mI (306186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (311186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 25.90°C | Hum: 61.8% | Light: 429 | Time: 310739 ms[0m
+[0;32mI (311186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (316186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.10°C | Hum: 77.7% | Light: 607 | Time: 315739 ms[0m
+[0;32mI (316186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (321186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.10°C | Hum: 75.7% | Light: 420 | Time: 320739 ms[0m
+[0;32mI (321186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (326186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.30°C | Hum: 70.2% | Light: 827 | Time: 325739 ms[0m
+[0;32mI (326186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (331186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.40°C | Hum: 64.7% | Light: 3 | Time: 330739 ms[0m
+[0;32mI (331186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (336186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.10°C | Hum: 71.0% | Light: 526 | Time: 335739 ms[0m
+[0;32mI (336186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (341186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.30°C | Hum: 70.5% | Light: 59 | Time: 340739 ms[0m
+[0;32mI (341186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (346186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.80°C | Hum: 63.9% | Light: 449 | Time: 345739 ms[0m
+[0;32mI (346186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (351186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.70°C | Hum: 64.8% | Light: 465 | Time: 350739 ms[0m
+[0;32mI (351186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (356186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.60°C | Hum: 61.3% | Light: 826 | Time: 355739 ms[0m
+[0;32mI (356186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (361186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.40°C | Hum: 65.7% | Light: 83 | Time: 360739 ms[0m
+[0;32mI (361186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (366186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.00°C | Hum: 79.6% | Light: 48 | Time: 365739 ms[0m
+[0;32mI (366186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (371186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.20°C | Hum: 72.5% | Light: 66 | Time: 370739 ms[0m
+[0;32mI (371186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (376186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.90°C | Hum: 70.1% | Light: 650 | Time: 375739 ms[0m
+[0;32mI (376186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (381186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.60°C | Hum: 79.5% | Light: 516 | Time: 380739 ms[0m
+[0;32mI (381186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (386186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.00°C | Hum: 74.9% | Light: 40 | Time: 385739 ms[0m
+[0;32mI (386186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (391186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.40°C | Hum: 76.9% | Light: 1010 | Time: 390739 ms[0m
+[0;32mI (391186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (396186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.00°C | Hum: 64.5% | Light: 461 | Time: 395739 ms[0m
+[0;32mI (396186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (401186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.60°C | Hum: 64.4% | Light: 994 | Time: 400739 ms[0m
+[0;32mI (401186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+ (406186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.50°C | Hum: 78.3% | Light: 578 | Time: 405739 ms
+[0;32mI (406186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (411186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.10°C | Hum: 66.6% | Light: 856 | Time: 410739 ms[0m
+[0;32mI (411186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (416186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.50°C | Hum: 78.0% | Light: 326 | Time: 415739 ms[0m
+[0;32mI (416186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (421186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.20°C | Hum: 61.9% | Light: 724 | Time: 420739 ms[0m
+[0;32mI (421186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (426186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.80°C | Hum: 78.3% | Light: 260 | Time: 425739 ms[0m
+[0;32mI (426186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (431186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.90°C | Hum: 78.2% | Light: 923 | Time: 430739 ms[0m
+[0;32mI (431186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (436186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.40°C | Hum: 60.0% | Light: 748 | Time: 435739 ms[0m
+[0;32mI (436186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (441186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 28.30°C | Hum: 64.5% | Light: 920 | Time: 440739 ms[0m
+[0;32mI (441186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (446186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 25.70°C | Hum: 72.4% | Light: 390 | Time: 445739 ms[0m
+[0;32mI (446186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (451186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.30°C | Hum: 76.0% | Light: 429 | Time: 450739 ms[0m
+[0;32mI (451186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (456186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.50°C | Hum: 70.5% | Light: 13 | Time: 455739 ms[0m
+[0;32mI (456186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (461186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 25.70°C | Hum: 79.3% | Light: 465 | Time: 460739 ms[0m
+[0;32mI (461186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (466186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.20°C | Hum: 68.8% | Light: 594 | Time: 465739 ms[0m
+[0;32mI (466186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (471186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 33.50°C | Hum: 76.6% | Light: 863 | Time: 470739 ms[0m
+[0;32mI (471186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (476186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.10°C | Hum: 73.4% | Light: 60 | Time: 475739 ms[0m
+[0;32mI (476186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (481186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.90°C | Hum: 72.5% | Light: 1023 | Time: 480739 ms[0m
+[0;32mI (481186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (486186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.00°C | Hum: 60.4% | Light: 453 | Time: 485739 ms[0m
+[0;32mI (486186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (491186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.20°C | Hum: 64.2% | Light: 1010 | Time: 490739 ms[0m
+[0;32mI (491186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (496186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.40°C | Hum: 77.7% | Light: 416 | Time: 495739 ms[0m
+[0;32mI (496186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (501186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.00°C | Hum: 60.5% | Light: 543 | Time: 500739 ms[0m
+[0;32mI (501186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (506186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.80°C | Hum: 60.9% | Light: 579 | Time: 505739 ms[0m
+[0;32mI (506186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (511186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.10°C | Hum: 73.0% | Light: 524 | Time: 510739 ms[0m
+[0;32mI (511186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (516186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.30°C | Hum: 77.8% | Light: 502 | Time: 515739 ms[0m
+[0;32mI (516186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (521186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.90°C | Hum: 63.7% | Light: 467 | Time: 520739 ms[0m
+[0;32mI (521186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (526186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 30.80°C | Hum: 63.3% | Light: 722 | Time: 525739 ms[0m
+[0;32mI (526186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (531186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.00°C | Hum: 75.6% | Light: 874 | Time: 530739 ms[0m
+[0;32mI (531186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (536186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.50°C | Hum: 79.6% | Light: 863 | Time: 535739 ms[0m
+[0;32mI (536186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (541186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.90°C | Hum: 60.9% | Light: 111 | Time: 540739 ms[0m
+[0;32mI (541186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (546186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.00°C | Hum: 74.4% | Light: 730 | Time: 545739 ms[0m
+[0;32mI (546186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (551186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.20°C | Hum: 69.7% | Light: 187 | Time: 550739 ms[0m
+[0;32mI (551186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (556186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.00°C | Hum: 61.1% | Light: 692 | Time: 555739 ms[0m
+[0;32mI (556186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (561186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.30°C | Hum: 71.6% | Light: 280 | Time: 560739 ms[0m
+[0;32mI (561186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (566186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.70°C | Hum: 64.5% | Light: 82 | Time: 565739 ms[0m
+[0;32mI (566186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (571186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.40°C | Hum: 60.0% | Light: 860 | Time: 570739 ms[0m
+[0;32mI (571186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (576186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.20°C | Hum: 61.2% | Light: 675 | Time: 575739 ms[0m
+[0;32mI (576186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (581186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 26.60°C | Hum: 65.6% | Light: 37 | Time: 580739 ms[0m
+[0;32mI (581186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (586186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 35.40°C | Hum: 70.0% | Light: 868 | Time: 585739 ms[0m
+[0;32mI (586186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (591186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 29.70°C | Hum: 62.9% | Light: 589 | Time: 590739 ms[0m
+[0;32mI (591186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (596186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.20°C | Hum: 75.9% | Light: 101 | Time: 595739 ms[0m
+[0;32mI (596186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (601186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 27.90°C | Hum: 69.0% | Light: 750 | Time: 600739 ms[0m
+[0;32mI (601186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (606186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.60°C | Hum: 69.4% | Light: 874 | Time: 605739 ms[0m
+[0;32mI (606186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (611186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.40°C | Hum: 79.7% | Light: 426 | Time: 610739 ms[0m
+[0;32mI (611186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (616186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 34.60°C | Hum: 64.5% | Light: 142 | Time: 615739 ms[0m
+[0;32mI (616186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (621186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 31.90°C | Hum: 66.3% | Light: 577 | Time: 620739 ms[0m
+[0;32mI (621186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (626186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.30°C | Hum: 72.2% | Light: 169 | Time: 625739 ms[0m
+[0;32mI (626186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m
+[0;32mI (631186) ESP_NOW_SENSOR_SENDER: 📡 Sent → Temp: 32.70°C | Hum: 66.3% | Light: 926 | Time: 630739 ms[0m
+[0;32mI (631186) ESP_NOW_SENSOR_SENDER: 📤 Send status: ✅ Success[0m

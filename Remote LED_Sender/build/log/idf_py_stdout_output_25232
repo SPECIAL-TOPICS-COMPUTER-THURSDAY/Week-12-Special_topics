@@ -1,0 +1,1646 @@
+Command: C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\Wipat\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Remote LED_Sender\build\Remote_LED_Sender.elf C:\Users\Wipat\LAB12_SP\Week-12-Special_topics\Remote LED_Sender\build\bootloader\bootloader.elf --force-color -m 'C:\Users\Wipat\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\Wipat\esp\v5.5.1\esp-idf\tools\idf.py'
+	�"%=5
+[0;32mI (40) boot�ets Jun  8 2016 00:22:57[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct  9 2025 11:50:35[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v1.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1826ch ( 98924) map[0m
+[0;32mI (121) esp_image: segment 1: paddr=00028294 vaddr=3ffb0000 size=03eech ( 16108) load[0m
+[0;32mI (128) esp_image: segment 2: paddr=0002c188 vaddr=40080000 size=03e90h ( 16016) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=81f34h (532276) map[0m
+[0;32mI (316) esp_image: segment 4: paddr=000b1f5c vaddr=40083e90 size=13f20h ( 81696) load[0m
+[0;32mI (348) esp_image: segment 5: paddr=000c5e84 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (360) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (360) boot: Disabling RNG early entropy source...[0m
+[0;32mI (371) cpu_start: Multicore app[0m
+[0;32mI (379) cpu_start: Pro cpu start user code[0m
+[0;32mI (379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (379) app_init: Application information:[0m
+[0;32mI (379) app_init: Project name:     Remote_LED_Sender[0m
+[0;32mI (384) app_init: App version:      e505026[0m
+[0;32mI (388) app_init: Compile time:     Oct  9 2025 11:50:10[0m
+[0;32mI (393) app_init: ELF file SHA256:  8b71a683d...[0m
+[0;32mI (397) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (401) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (405) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (409) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (413) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (419) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (424) heap_init: At 3FFB7FD0 len 00028030 (160 KiB): DRAM[0m
+[0;32mI (429) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (435) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (440) heap_init: At 40097DB0 len 00008250 (32 KiB): IRAM[0m
+[0;32mI (447) spi_flash: detected chip: generic[0m
+[0;32mI (449) spi_flash: flash io: dio[0m
+[0;33mW (452) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (465) main_task: Started on CPU0[0m
+[0;32mI (475) main_task: Calling app_main()[0m
+[0;32mI (505) wifi:wifi driver task: 3ffbfc10, prio:23, stack:6656, core=0[0m
+[0;32mI (515) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (515) wifi:wifi certification version: v7.0[0m
+[0;32mI (515) wifi:config NVS flash: enabled[0m
+[0;32mI (515) wifi:config nano formatting: disabled[0m
+[0;32mI (525) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (525) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (525) wifi:Init management short buffer num: 32[0m
+[0;32mI (535) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (535) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (545) wifi:Init static rx buffer num: 10[0m
+[0;32mI (545) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (555) wifi_init: rx ba win: 6[0m
+[0;32mI (555) wifi_init: accept mbox: 6[0m
+[0;32mI (555) wifi_init: tcpip mbox: 32[0m
+[0;32mI (555) wifi_init: udp mbox: 6[0m
+[0;32mI (565) wifi_init: tcp mbox: 6[0m
+[0;32mI (565) wifi_init: tcp tx win: 5760[0m
+[0;32mI (565) wifi_init: tcp rx win: 5760[0m
+[0;32mI (575) wifi_init: tcp mss: 1440[0m
+[0;32mI (575) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (575) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (585) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (655) wifi:mode : sta (9c:9c:1f:d5:6a:00)[0m
+[0;32mI (665) wifi:enable tsf[0m
+[0;32mI (1165) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: 🚀 ESP-NOW LED Sender Ready[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: 📍 My MAC = 9C:9C:1F:D5:6A:00[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (3175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (3175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (5175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (5175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (7175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (7175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (9175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (9175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (11175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (11175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (13175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (13185) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (15175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (15175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (17175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (17175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (19175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (19175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (21175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (21175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (23175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (23175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (25175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (25175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (27175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (27175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (29175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (29175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (31175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (31175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (33175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (33175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (35175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (35175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (37175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (37175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (39175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (39175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (41175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (41175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (43175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (43175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (45175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (45175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (47175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (47175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (49175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (49175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (51175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (51175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (53175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (53175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (55175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (55175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (57175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (57175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (59175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (59175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (61175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (61175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (63175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (63175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (65175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (65175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (67175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (67175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (69175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (69175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (71175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (71175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (73175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (73175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (75175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (75175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (77175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (77175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (79175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (79175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (81175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (81175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (83175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (83175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (85175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (85175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (87175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (87175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (89175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (89175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (91175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (91175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (93175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (93175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (95175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (95175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (97175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (97175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (99175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (99175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (101175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (101175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (103175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (103175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (105175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (105175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (107175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (107175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (109175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (109175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (111175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (111175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (113175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (113175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (115175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (115175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (117175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (117175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (119175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (119175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (121175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (121175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (123175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (123175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (125175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (125175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (127175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (127175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (129175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (129175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (131175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (131175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (133175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (133175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (135175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (135175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (137175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (137175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (139175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (139175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (141175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (141175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (143175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (143175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (145175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (145175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (147175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (147175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (149175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (149175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (151175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (151175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (153175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (153175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (155175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (155175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (157175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (157175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (159175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (159175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (161175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (161175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (163175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (163175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (165175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (165175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (167175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (167175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (169175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (169175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (171175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (171175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (173175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (173175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (175175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (175175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (177175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (177175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (179175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (179175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (181175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (181175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (183175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (183175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (185175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (185175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (187175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (187175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+Iets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOpy source...
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1826ch ( 98924) map[0m
+[0;32mI (121) esp_image: segment 1: paddr=00028294 vaddr=3ffb0000 size=03eech ( 16108) load[0m
+[0;32mI (127) esp_image: segment 2: paddr=0002c188 vaddr=40080000 size=03e90h ( 16016) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=81f34h (532276) map[0m
+[0;32mI (316) esp_image: segment 4: paddr=000b1f5c vaddr=40083e90 size=13f20h ( 81696) load[0m
+[0;32mI (348) esp_image: segment 5: paddr=000c5e84 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (360) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (360) boot: Disabling RNG early entropy source...[0m
+[0;32mI (370) cpu_start: Multicore app[0m
+[0;32mI (379) cpu_start: Pro cpu start user code[0m
+[0;32mI (379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (379) app_init: Application information:[0m
+[0;32mI (379) app_init: Project name:     Remote_LED_Sender[0m
+[0;32mI (384) app_init: App version:      e505026[0m
+[0;32mI (388) app_init: Compile time:     Oct  9 2025 11:50:10[0m
+[0;32mI (393) app_init: ELF file SHA256:  8b71a683d...[0m
+[0;32mI (397) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (401) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (405) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (409) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (413) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (419) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (424) heap_init: At 3FFB7FD0 len 00028030 (160 KiB): DRAM[0m
+[0;32mI (429) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (435) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (440) heap_init: At 40097DB0 len 00008250 (32 KiB): IRAM[0m
+[0;32mI (447) spi_flash: detected chip: generic[0m
+[0;32mI (449) spi_flash: flash io: dio[0m
+[0;33mW (452) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (465) main_task: Started on CPU0[0m
+[0;32mI (475) main_task: Calling app_main()[0m
+[0;32mI (505) wifi:wifi driver task: 3ffbfc10, prio:23, stack:6656, core=0[0m
+[0;32mI (515) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (515) wifi:wifi certification version: v7.0[0m
+[0;32mI (515) wifi:config NVS flash: enabled[0m
+[0;32mI (515) wifi:config nano formatting: disabled[0m
+[0;32mI (525) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (525) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (525) wifi:Init management short buffer num: 32[0m
+[0;32mI (535) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (535) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (545) wifi:Init static rx buffer num: 10[0m
+[0;32mI (545) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (555) wifi_init: rx ba win: 6[0m
+[0;32mI (555) wifi_init: accept mbox: 6[0m
+[0;32mI (555) wifi_init: tcpip mbox: 32[0m
+[0;32mI (555) wifi_init: udp mbox: 6[0m
+[0;32mI (565) wifi_init: tcp mbox: 6[0m
+[0;32mI (565) wifi_init: tcp tx win: 5760[0m
+[0;32mI (565) wifi_init: tcp rx win: 5760[0m
+[0;32mI (575) wifi_init: tcp mss: 1440[0m
+[0;32mI (575) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (575) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (585) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (655) wifi:mode : sta (9c:9c:1f:d5:6a:00)[0m
+[0;32mI (655) wifi:enable tsf[0m
+[0;32mI (1165) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: 🚀 ESP-NOW LED Sender Ready[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: 📍 My MAC = 9C:9C:1F:D5:6A:00[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1165) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (3175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (3175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (5175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (5175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (7175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (7175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (9175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (9175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (11175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (11175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (13175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (13175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (15175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (15175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (17175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (17175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (19175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (19175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (21175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (21175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (23175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (23175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (25175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (25175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (27175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (27175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (29175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (29175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (31175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (31175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (33175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (33175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (35175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (35175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (37175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (37175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (39175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (39175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (41175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (41175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (43175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (43175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (45175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (45175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (47175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (47175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (49175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (49175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (51175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (51175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (53175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (53175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (55175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (55175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (57175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (57175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (59175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (59175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (61175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (61175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (63175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (63175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (65175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (65175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (67175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (67175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (69175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (69175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (71175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (71175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (73175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (73175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (75175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (75175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (77175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (77175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (79175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (79175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (81175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (81175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (83175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (83175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (85175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (85175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (87175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (87175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (89175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (89175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (91175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (91175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (93175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (93175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (95175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (95175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (97175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (97175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (99175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (99175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (101175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (101175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (103175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (103175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (105175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (105175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (107175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (107175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (109175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (109175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (111175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (111175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (113175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (113175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (115175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (115175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (117175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (117175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (119175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (119175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (121175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (121175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (123175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (123175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (125175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (125175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (127175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (127175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (129175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (129175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (131175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (131175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (133175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (133175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (135175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (135175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (137175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (137175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (139175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (139175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (141175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (141175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (143175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (143175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (145175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (145175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (147175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (147175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (149175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (149175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (151175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (151175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (153175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (153175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (155175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (155175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (157175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (157175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (159175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (159175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (161175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (161175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (163175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (163175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (165175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (165175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (167175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (167175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (169175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (169175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (171175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (171175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (173175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (173175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (175175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (175175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (177175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (177175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (179175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (179175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (181175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (181175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (183175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (183175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (185175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (185175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (187175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (187175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (189175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (189175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (191175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (191175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (193175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (193175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (195175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (195175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (197175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (197175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (199175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (199175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (201175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (201175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (203175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (203175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (205175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (205175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (207175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (207175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (209175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (209175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (211175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (211175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (213175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (213175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (215175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (215175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (217175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (217175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (219175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (219175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (221175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (221175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (223175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (223175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (225175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (225175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (227175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (227175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (229175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (229175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (231175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (231175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (233175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (233175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (235175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (235175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (237175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (237175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (239175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (239175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (241175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (241175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (243175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (243175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (245175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (245175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (247175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (247175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (249175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (249175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (251175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (251175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (253175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (253175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (255175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (255175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (257175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (257175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (259175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (259175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (261175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (261175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (263175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (263175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (265175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (265175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (267175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (267175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (269175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (269175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (271175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (271175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (273175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (273175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (275175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (275175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (277175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (277175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (279175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (279175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (281175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (281175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (283175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (283175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (285175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (285175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (287175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (287175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (289175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (289175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (291175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (291175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (293175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (293175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (295175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (295175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (297175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (297175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (299175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (299175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (301175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (301175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (303175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (303175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (305175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (305175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (307175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (307175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (309175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (309175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (311175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (311175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (313175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (313175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (315175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (315175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (317175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (317175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (319175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (319175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (321175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (321175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (323175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (323175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (325175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (325175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (327175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (327175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (329175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (329175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (331175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (331175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (333175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (333175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (335175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (335175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (337175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (337175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (339175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (339175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (341175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (341175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (343175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (343175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (345175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (345175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (347175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (347175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (349175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (349175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (351175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (351175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (353175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (353175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (355175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (355175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (357175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (357175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (359175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (359175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (361175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (361175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (363175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (363175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (365175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (365175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (367175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (367175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (369175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (369175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (371175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (371175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (373175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (373175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (375175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (375175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (377175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (377175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (379175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (379175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (381175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (381175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (383175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (383175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (385175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (385175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (387175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (387175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (389175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (389175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (391175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (391175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (393175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (393175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (395175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (395175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (397175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (397175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (399175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (399175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (401175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (401175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (403175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (403175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (405175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (405175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (407175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (407175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (409175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (409175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (411175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (411175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (413175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (413175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (415175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (415175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (417175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (417175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (419175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (419175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (421175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (421175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (423175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (423175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (425175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (425175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (427175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (427175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (429175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (429175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (431175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (431175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (433175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (433175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (435175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (435175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (437175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (437175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (439175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (439175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (441175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (441175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (443175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (443175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (445175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (445175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (447175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (447175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (449175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (449175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (451175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (451175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (453175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (453175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (455175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (455175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (457175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (457175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (459175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (459175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (461175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (461175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (463175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (463175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (465175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (465175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (467175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (467175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (469175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (469175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (471175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (471175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (473175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (473175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (475175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (475175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (477175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (477175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (479175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (479175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (481175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (481175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (483175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (483175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (485175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (485175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (487175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (487175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (489175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (489175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (491175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (491175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (493175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (493175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (495175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (495175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (497175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (497175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (499175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (499175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (501175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (501175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (503175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (503175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (505175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (505175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (507175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (507175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (509175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (509175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (511175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (511175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (513175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (513175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (515175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (515175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (517175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (517175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (519175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (519175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (521175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (521175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (523175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (523175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (525175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (525175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (527175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (527175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (529175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (529175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (531175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (531175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (533175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (533175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (535175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (535175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (537175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (537175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (539175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (539175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (541175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (541175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (543175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (543175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (545175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (545175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (547175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (547175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (549175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (549175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (551175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (551175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (553175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (553175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (555175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (555175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (557175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (557175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (559175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (559175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (561175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (561175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (563175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (563175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (565175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (565175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (567175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (567175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (569175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (569175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (571175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (571175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (573175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (573175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (575175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (575175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (577175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (577175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (579175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (579175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (581175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (581175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (583175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (583175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (585175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (585175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (587175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (587175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (589175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (589175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (591175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (591175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (593175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (593175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (595175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (595175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (597175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (597175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (599175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (599175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (601175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (601175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (603175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (603175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (605175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (605175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (607175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (607175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (609175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (609175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (611175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (611175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (613175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (613175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (615175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (615175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (617175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (617175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (619175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (619175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (621175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (621175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (623175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (623175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (625175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (625175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (627175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (627175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (629175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (629175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (631175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (631175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (633175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (633175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (635175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (635175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (637175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (637175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (639175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (639175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (641175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (641175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (643175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (643175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (645175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (645175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (647175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (647175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (649175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (649175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (651175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (651175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (653175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (653175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (655175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (655175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (657175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (657175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (659175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (659175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (661175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (661175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (663175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (663175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (665175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (665175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (667175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (667175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (669175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (669175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (671175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (671175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (673175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (673175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (675175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (675175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (677175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (677175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (679175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (679175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (681175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (681175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (683175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (683175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (685175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (685175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (687175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (687175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (689175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (689175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (691175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (691175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (693175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (693175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (695175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (695175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (697175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (697175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (699175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (699175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (701175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (701175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (703175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (703175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (705175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (705175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (707175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (707175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (709175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (709175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (711175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (711175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (713175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (713175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (715175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (715175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (717175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (717175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (719175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (719175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (721175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (721175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (723175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (723175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (725175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (725175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (727175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (727175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (729175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (729175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (731175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (731175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (733175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (733175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (735175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (735175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (737175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (737175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (739175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (739175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (741175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (741175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (743175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (743175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (745175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (745175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (747175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (747175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (749175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (749175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (751175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (751175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (753175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (753175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (755175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (755175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (757175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (757175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (759175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (759175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (761175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (761175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (763175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (763175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (765175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (765175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (767175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (767175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (769175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (769175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (771175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (771175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (773175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (773175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (775175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (775175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (777175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (777175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (779175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (779175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (781175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (781175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (783175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (783175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (785175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (785175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (787175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (787175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (789175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (789175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (791175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (791175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (793175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (793175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (795175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (795175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (797175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (797175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (799175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (799175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (801175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (801175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (803175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (803175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (805175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (805175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (807175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (807175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (809175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (809175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (811175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (811175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (813175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (813175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (815175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (815175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (817175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (817175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (819175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (819175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (821175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (821175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (823175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (823175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (825175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (825175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (827175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (827175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (829175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (829175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (831175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (831175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (833175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (833175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (835175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (835175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (837175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (837175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (839175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (839175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (841175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (841175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (843175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (843175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (845175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (845175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (847175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (847175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (849175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (849175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (851175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (851175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (853175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (853175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (855175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (855175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (857175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (857175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (859175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (859175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (861175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (861175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (863175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (863175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (865175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (865175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (867175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (867175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (869175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (869175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (871175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (871175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (873175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (873175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (875175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (875175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (877175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (877175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (879175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (879175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (881175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (881175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (883175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (883175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (885175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (885175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (887175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (887175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (889175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (889175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (891175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (891175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (893175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (893175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (895175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (895175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (897175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (897175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (899175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (899175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (901175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (901175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (903175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (903175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (905175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (905175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (907175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (907175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (909175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (909175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (911175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (911175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (913175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (913175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (915175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (915175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (917175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (917175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (919175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (919175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (921175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (921175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (923175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (923175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (925175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (925175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (927175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (927175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (929175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (929175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (931175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (931175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (933175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (933175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (935175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (935175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (937175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (937175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (939175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (939175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (941175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (941175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (943175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (943175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (945175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (945175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (947175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (947175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (949175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (949175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (951175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (951175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (953175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (953175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (955175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (955175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (957175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (957175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (959175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (959175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (961175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (961175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (963175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (963175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (965175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (965175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (967175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (967175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (969175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (969175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (971175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (971175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (973175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (973175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (975175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (975175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (977175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (977175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (979175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (979175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (981175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (981175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (983175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (983175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (985175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (985175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (987175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (987175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (989175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (989175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (991175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (991175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (993175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (993175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (995175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (995175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (997175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (997175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (999175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (999175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1001175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1001175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1003175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1003175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1005175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1005175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1007175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1007175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1009175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1009175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1011175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1011175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1013175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1013175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1015175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1015175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1017175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1017175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1019175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1019175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1021175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1021175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1023175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1023175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1025175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1025175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1027175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1027175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1029175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1029175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1031175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1031175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1033175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1033175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1035175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1035175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1037175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1037175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1039175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1039175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1041175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1041175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1043175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1043175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1045175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1045175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1047175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1047175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1049175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1049175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1051175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1051175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1053175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1053175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1055175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1055175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1057175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1057175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1059175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1059175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1061175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1061175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1063175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1063175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1065175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1065175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1067175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1067175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1069175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1069175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1071175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1071175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1073175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1073175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1075175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1075175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1077175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1077175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1079175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1079175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1081175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1081175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1083175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1083175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1085175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1085175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1087175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1087175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1089175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1089175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1091175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1091175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1093175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1093175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1095175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1095175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1097175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1097175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1099175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1099175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1101175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1101175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1103175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1103175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1105175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1105175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1107175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1107175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1109175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1109175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1111175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1111175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1113175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1113175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1115175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1115175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1117175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1117175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1119175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1119175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1121175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1121175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1123175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1123175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1125175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1125175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1127175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1127175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1129175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1129175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1131175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1131175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1133175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1133175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1135175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1135175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1137175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1137175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1139175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1139175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1141175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1141175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1143175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1143175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1145175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1145175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1147175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1147175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1149175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1149175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1151175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1151175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1153175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1153175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1155175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1155175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1157175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1157175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1159175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1159175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1161175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1161175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1163175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1163175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1165175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1165175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1167175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1167175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1169175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1169175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1171175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1171175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1173175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1173175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1175175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1175175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1177175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1177175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1179175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1179175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1181175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1181175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1183175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1183175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1185175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1185175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1187175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1187175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1189175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1189175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1191175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1191175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1193175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1193175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1195175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1195175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1197175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1197175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1199175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1199175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1201175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1201175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1203175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1203175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1205175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1205175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1207175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1207175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1209175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1209175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1211175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1211175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1213175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1213175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1215175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1215175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1217175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1217175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1219175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1219175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1221175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1221175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1223175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1223175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1225175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1225175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1227175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1227175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1229175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1229175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1231175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1231175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1233175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1233175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1235175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1235175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1237175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1237175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1239175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1239175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1241175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1241175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1243175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1243175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1245175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1245175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1247175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1247175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1249175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1249175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1251175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1251175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1253175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1253175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1255175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1255175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1257175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1257175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1259175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1259175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1261175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1261175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1263175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1263175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1265175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1265175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1267175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1267175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1269175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1269175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1271175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1271175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1273175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=127[0m
+[0;32mI (1273175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1275175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=95[0m
+[0;32mI (1275175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1277175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=63[0m
+[0;32mI (1277175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1279175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=31[0m
+[0;32mI (1279175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1281175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=0[0m
+[0;32mI (1281175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1283175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=32[0m
+[0;32mI (1283175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1285175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=64[0m
+[0;32mI (1285175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1287175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=96[0m
+[0;32mI (1287175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1289175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=128[0m
+[0;32mI (1289175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1291175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=160[0m
+[0;32mI (1291175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1293175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=192[0m
+[0;32mI (1293175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1295175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=224[0m
+[0;32mI (1295175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1297175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=255[0m
+[0;32mI (1297175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1299175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=223[0m
+[0;32mI (1299175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1301175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=191[0m
+[0;32mI (1301175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
+[0;32mI (1303175) ESP_NOW_LED_SENDER: 📤 Sent: state=1 brightness=159[0m
+[0;32mI (1303175) ESP_NOW_LED_SENDER: Send ✅ OK[0m
