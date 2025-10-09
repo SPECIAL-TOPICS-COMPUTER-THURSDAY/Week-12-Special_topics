@@ -156,7 +156,7 @@ esp_now_test/
 ใช้ Text Editor ที่ชอบเปิดไฟล์ `main/main.c` และแก้ไขเป็น:
 
 ```c
-#include <stdio.h>
+#include <stdio.h>w
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "esp_log.h"
