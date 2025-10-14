@@ -1,3 +1,3 @@
 cmake_minimum_required(VERSION 3.16)
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
-project(twowaychat_receiver)    # หรือ espnow_receiver, espnow_bidirectional
+project(2way_receiver)
